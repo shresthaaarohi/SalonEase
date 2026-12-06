@@ -1,0 +1,95 @@
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #eadcf8, #fce4ec);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+.container, .dashboard {
+    background: white;
+    width: 350px;
+    max-width: 100%;
+    padding: 35px;
+    border-radius: 18px;
+    text-align: center;
+    box-shadow: 0 5px 25px rgba(0,0,0,0.15);
+}
+
+h1 {
+    color: purple;
+    font-size: 32px;
+}
+
+h2 {
+    color: #800080;
+}
+
+p {
+    color: gray;
+}
+
+.tabs {
+    display: flex;
+    gap: 10px;
+    margin: 25px 0;
+}
+
+button {
+    cursor: pointer;
+    border: none;
+    border-radius: 7px;
+}
+
+.tabs button {
+    width: 50%;
+    padding: 12px;
+    background: #f1e3f5;
+    color: purple;
+}
+
+input, select {
+    width: 100%;
+    padding: 13px;
+    margin: 9px 0;
+    border: 1px solid #ddd;
+    border-radius: 7px;
+    box-sizing: border-box;
+    font-size: 15px;
+}
+
+input:focus, select:focus {
+    outline: none;
+    border-color: purple;
+}
+
+.submit, .logout {
+    width: 100%;
+    padding: 14px;
+    margin-top: 15px;
+    background: purple;
+    color: white;
+    font-size: 16px;
+}
+
+.submit:hover, .logout:hover {
+    background: #590059;
+}
+
+#message {
+    color: purple;
+    margin-top: 20px;
+}
+
+#userInfo {
+    line-height: 2;
+}
+
+.dashboard h2 {
+    margin-top: 30px;
+}

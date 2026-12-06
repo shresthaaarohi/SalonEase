@@ -1,0 +1,71 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>SalonEase</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Login and Signup Page -->
+    <div class="container" id="mainPage">
+
+        <h1>✂ SalonEase</h1>
+        <p>Beauty Begins With You</p>
+
+        <div class="tabs">
+            <button onclick="signup()">Sign Up</button>
+            <button onclick="loginPage()">Login</button>
+        </div>
+
+        <h2 id="heading">Create Account</h2>
+
+         Signup Form 
+        <div id="signupForm">
+
+            <input type="text" id="name" placeholder="Full Name">
+            <input type="email" id="email" placeholder="Email Address">
+            <input type="password" id="password" placeholder="Password">
+
+            <select id="role">
+                <option value="Customer">Customer</option>
+                <option value="Staff">Staff</option>
+                <option value="Admin">Admin</option>
+            </select>
+
+            <button class="submit" onclick="register()">
+                Sign Up
+            </button>
+
+        </div>
+
+         Login Form 
+        <div id="loginForm" style="display:none;">
+            <input type="email" id="loginEmail" placeholder="Email Address">
+            <input type="password" id="loginPassword" placeholder="Password">
+            <button class="submit" onclick="checkLogin()">
+                Login
+            </button>
+
+        </div>
+
+        <p id="message"></p>
+
+    </div>
+ Dashboard Page 
+    <div class="dashboard" id="dashboard" style="display:none;">
+
+        <h1>SalonEase</h1>
+         <h2>Welcome to Your Dashboard!</h2>
+         <p id="userInfo"></p>
+
+        <button class="logout" onclick="logout()">
+            Logout
+        </button>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
